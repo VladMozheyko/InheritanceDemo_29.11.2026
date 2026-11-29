@@ -42,4 +42,8 @@ public class Employee {
     public void setName(String name) {
         this.name = name;
     }
+
+    public void doSpecificWork(){
+        System.out.println(name + " does specific thing");
+    }
 }

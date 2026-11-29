@@ -22,6 +22,10 @@ public class Programmer extends Employee{
         System.out.println();
     }
 
+    /**
+     * Переопределяем метод. Аннотация override - умный комментарий, она показывает, что этот метод есть у класса родителя
+     */
+    @Override
     public void doSpecificWork(){
         System.out.println(name + " does programmer's stuff");
     }

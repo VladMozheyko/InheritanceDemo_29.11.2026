@@ -28,8 +28,9 @@ public class Accountant extends Employee{
         this.qualification = qualification; // this - ссылка на текущий экземпляр класса. По факту даем команду присвоить qualification текущему полю в классу Accountant
     }
 
+    @Override
     public void doSpecificWork(){
-        System.out.println(name + " has " + qualification + " and do accountant's thing");
+        System.out.println(name + " has " + qualification + " and does accountant's thing");
     }
 
 }
