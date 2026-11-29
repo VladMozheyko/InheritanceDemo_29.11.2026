@@ -2,8 +2,10 @@ package org.example;
 
 /**
  * Предок для всех работнкиов в нем содержится общая информация, которая будет нужна каждому работнику
+ * После того как класс стал абстрактным, мы можем создавать методы без реализации - мы обязываем наследника класса создать эту
+ * реализацию. Прием называется программирование по контракту
  */
-public class Employee {
+public abstract class Employee {
 
     String name;
     String position;
@@ -43,7 +45,5 @@ public class Employee {
         this.name = name;
     }
 
-    public void doSpecificWork(){
-        System.out.println(name + " does specific thing");
-    }
+    public abstract void doSpecificWork();
 }

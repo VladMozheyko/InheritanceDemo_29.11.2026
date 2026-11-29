@@ -31,7 +31,7 @@ public class Main {
         Secretary secretary = new Secretary("Sveta", "Secretary", 5000.0);
 
         secretary.work();
-        // Обратите вмнимание - мы не переопределили этот метод, поэотму он получаем реализацию от родителя
+        // Обратите вмнимание - теперь мы обязаны переопределить метод. Программирование по контракту
         secretary.doSpecificWork();
 
     }

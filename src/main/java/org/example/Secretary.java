@@ -23,5 +23,10 @@ public class Secretary extends Employee{
     }
 
 
+    @Override
+    public void doSpecificWork() {
+        System.out.println(name + " does specific secretary's work");
+    }
+
 
 }
