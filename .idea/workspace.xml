@@ -5,7 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="10d47704-0767-45c2-bb21-59ed25835c6a" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/IEmployee.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Accountant.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/Accountant.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Employee.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/Employee.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Programmer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/Programmer.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Secretary.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/Secretary.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -17,6 +20,7 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Class" />
+        <option value="Interface" />
       </list>
     </option>
   </component>

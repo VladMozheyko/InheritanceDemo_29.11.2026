@@ -2,7 +2,7 @@ package org.example;
 
 import java.util.ArrayList;
 
-public class Secretary extends Employee{
+public class Secretary extends Employee implements IEmployee{
 
     ArrayList<String> languages = new ArrayList<>();
 

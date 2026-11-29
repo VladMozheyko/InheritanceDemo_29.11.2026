@@ -5,7 +5,7 @@ package org.example;
  * После того как класс стал абстрактным, мы можем создавать методы без реализации - мы обязываем наследника класса создать эту
  * реализацию. Прием называется программирование по контракту
  */
-public abstract class Employee {
+public class Employee {
 
     String name;
     String position;
@@ -45,5 +45,4 @@ public abstract class Employee {
         this.name = name;
     }
 
-    public abstract void doSpecificWork();
 }

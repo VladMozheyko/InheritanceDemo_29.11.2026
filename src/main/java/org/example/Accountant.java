@@ -3,7 +3,7 @@ package org.example;
 /**
  * Наследуемся от класса Employee
  */
-public class Accountant extends Employee{
+public class Accountant extends Employee implements IEmployee{
 
     String qualification;
 

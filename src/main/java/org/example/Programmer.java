@@ -2,7 +2,7 @@ package org.example;
 
 import java.util.ArrayList;
 
-public class Programmer extends Employee{
+public class Programmer extends Employee implements IEmployee{
 
     ArrayList<String> tools = new ArrayList<>();  // Список навыков
 

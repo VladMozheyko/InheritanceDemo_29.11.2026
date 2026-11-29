@@ -31,8 +31,18 @@ public class Main {
         Secretary secretary = new Secretary("Sveta", "Secretary", 5000.0);
 
         secretary.work();
-        // Обратите вмнимание - теперь мы обязаны переопределить метод. Программирование по контракту
+
         secretary.doSpecificWork();
 
+        // Этот класс не требует специфических задач, поэтому мы не реализуем интерфейс
+        Maintenance maintenance = new Maintenance("Nikolay", "Cleaner", 5000.0);
+
+        maintenance.work();
+
+        // Этот класс нуждается в переопределении поведения - специфических задачах, поэтому реализуем интерфейс
+        SystemAdministrator systemAdministrator = new SystemAdministrator("Olya", "Admin", 7000.0);
+        systemAdministrator.work();
+
+        systemAdministrator.doSpecificWork();
     }
 }
